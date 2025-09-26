@@ -21,6 +21,8 @@
             Console.WriteLine("Vastus " + calculation1);
             Console.WriteLine("Vastus " + calculation2);
             Console.WriteLine("Vastus " + calculation3);
+         // Melikaje siin
+        
         }
     }
 }
