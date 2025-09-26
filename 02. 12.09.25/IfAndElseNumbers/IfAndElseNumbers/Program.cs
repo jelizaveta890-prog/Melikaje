@@ -21,6 +21,9 @@
             else
             {
                 Console.WriteLine("Ei sisestanud vanust");
+                
+
+               // Melikaje on näinud
             }
         }
     }
