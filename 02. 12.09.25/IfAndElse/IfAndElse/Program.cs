@@ -26,6 +26,9 @@
                 Console.Beep();
                 Console.Beep();
                 Console.Beep();
+            
+              // melikaje on siin
+            
             }
         }
     }
