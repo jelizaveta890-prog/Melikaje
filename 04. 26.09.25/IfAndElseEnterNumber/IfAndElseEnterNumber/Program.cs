@@ -25,6 +25,6 @@
             {
                 Console.WriteLine("Kahtlane number. ERROR!!!");
             }
-        }
+        }  // Melikaje vaatas üle
     }
 }
